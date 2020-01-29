@@ -36,98 +36,32 @@ en donde se encasillaron distintas funcionalidades tales como:
  
 Luego de analizar la funcionalidad suministrada, planeamos una lista de historias de usuario en donde evaluaremos la importancia de estas para la creación y desarrollo de las tareas a programar. De esto sacamos el siguiente cuadro:
  
-id
-Responsable
-Tipo de usuario
-Solución
-Descripción
-t1
-Julián
--
-Escalamiento de bases de datos
-escalamiento de las bases de datos como maestras o esclavas
-t2
-Katherine, Julián
--
-Prueba de rendimiento despues de escalar
-Pruebas de rendimiento con instancias multiples por componente, con escalamiento horizontal.
-t3
-Alex
--
-Busqueda de solucion al bad request en reservation
-Solucion a problema de conexion con el microservicio reservation
-f1
-Nicolai, Sebastián, Alex
-Cliente
-Proveedor
-Correcciones y adiciones visuales de la aplicación.
-Adición de características, corrección de bugs, cambios de UI.
-a1
-Daniel
--
-Documentación del proyecto y de la metodología de desarrollo.
-Documento de Descripción de Arquitectura, Actividades de SCRUM.
+| id | Responsable |Tipo de usuario| Solución | Descripción |
+|------|--------------|-------------------|------------------|-----------------|
+| t1 | Julián |- NA|Escalamiento de bases de datos|Escalamiento de las bases de datos como maestras o esclavas
+| t2 | Katherine, Julián |- NA |Prueba de rendimiento despues de escalar | Pruebas de rendimiento con instancias multiples por componente, con escalamiento horizontal. |
+| t3 | Alex | - NA| Busqueda de solucion al bad request en reservation | Solucion a problema de conexion con el microservicio reservation. |
+| f1 | Nicolai, Sebastián, Alex | - Cliente, Proveedor | Correcciones y adiciones visuales de la aplicación. | Adición de características, corrección de bugs, cambios de UI. |
+| a1 | Daniel | - NA | Documentación del proyecto y de la metodología de desarrollo. | Documento de Descripción de Arquitectura, Actividades de SCRUM. |
  
 En este cuadro también evidenciamos un código para cada una de las historias de usuario, el tipo de cliente, la funcionalidad y las tareas importantes.
  
 Luego vamos a evaluar la importancia y la dificultad de cada una de las tareas con el fin de tener claro cuál es la funcional mas optima a desarrollar. De esta manera y después de evaluar tenemos los siguientes datos:
  
-Daniel (scrum master)
-Sebastian
-Alex
-Nicolai
-Julian
-katherine (tester)
- 
-id
-1
-2
-3
-4
-5
-6
-total
-t1
-1
-1
-2
-1
-1
-1
-1,17
-t2
-2
-2
-1
-3
-2
-2
-2,00
-t3
-3
-3
-3
-2
-3
-3
-2,83
-f1
-5
-5
-5
-5
-5
-5
-5
-a1
-4
-4
-4
-4
-4
-4
-4
- 
+1. Daniel (scrum master)
+2. Sebastian
+3. Alex
+4. Nicolai
+5. Julian
+6. katherine (tester)
+
+| id | 1 | 2 | 3 | 4 | 5 | 6 | total |
+|------|------|------|------|------|------|------|---------|
+| t1 | 1 | 1 | 2 | 1 | 1 | 1 | 1,17 |
+| t2 | 2 | 2 | 1 | 3 | 2 | 2 | 2,00 |
+| t3 | 3 | 3 | 3 | 2 | 3 | 3 | 2,83 |
+| f1 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+| a1 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 
  
 De este modo tenemos cada una de las historias de usuario evaluadas y así podemos atender a cual va a ser el odren a desarrollar. También cabe mencionar que la participación de cada uno de los estudiantes fue dispuesta de la siguiente manera:
  
