@@ -1,44 +1,40 @@
-
-
-<div class=pull-right> # Trip advisor ADD </div>
-
-Estudiantes:
-Daniel Alfonso Pinzon Chavarria
-Alex Jose Alberto Barreto Cajicá
-Katherine Viviana Sierra Briñez
-Alberto Nicolai Romero Martinez
-Julian David Rodriguez Ruiz
-Verbo Sebastian Camacho Silva
+# Trip advisor ADD
+## Estudiantes:
+**Daniel Alfonso Pinzon Chavarria, 
+Alex Jose Alberto Barreto Cajicá, 
+Katherine Viviana Sierra Briñez, .
+Alberto Nicolai Romero Martinez, 
+Julian David Rodriguez Ruiz, 
+Verbo Sebastian Camacho Silva**
  
-Introducción 
- 
-Nombre del sistema de software.
- 
-Nombre: SevereTrip
+## Introducción 
+
+### Nombre del sistema de software.
+
+**Nombre:** SevereTrip
 Descripción: Plataforma web para la promoción y venta de servicios de hotelería,
 restaurantes, viajes y alquiler de autos.
  
-Requisitos Funcionales (RF) 
+### Requisitos Funcionales (RF) 
  
-Definición y descripción de requisitos funcionales a partir de historias de usuario
+Definición y descripción de requisitos funcionales a partir de historias de usuario.
  
-	En primera instancia en clase se subió la funcionalidad pedida por el product owner,
+En primera instancia en clase se subió la funcionalidad pedida por el product owner,
 en donde se encasillaron distintas funcionalidades tales como:
  
-publicar/ver anuncios de:
-Hoteles
-Alquiler de autos
-Restaurantes
-Vuelos
-Perfil de usuario cliente/proveedor.
-Sistema de mensajería de usuarios.
-Sistema de reservas.
-Listas de favoritos.
-filtros dinámicos para búsquedas de servicios.
-sistema de facturación y cobros.
+1. publicar/ver anuncios de:
+   - Hoteles
+   - Alquiler de autos
+   - Restaurantes
+   - Vuelos
+2. Perfil de usuario cliente/proveedor.
+3. Sistema de mensajería de usuarios.
+4. Sistema de reservas.
+5. Listas de favoritos.
+6. filtros dinámicos para búsquedas de servicios.
+7. sistema de facturación y cobros.
  
 Luego de analizar la funcionalidad suministrada, planeamos una lista de historias de usuario en donde evaluaremos la importancia de estas para la creación y desarrollo de las tareas a programar. De esto sacamos el siguiente cuadro:
- 
  
 id
 Responsable
