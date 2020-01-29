@@ -164,36 +164,36 @@ Como se mencionó anteriormente se trabaja con Docker y Rancher, no se tienen ca
  
 ## Diseño Arquitectónico con descripción por vista
  
-#### Vista de descomposición
+### Vista de descomposición
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/descomposicion.jpg)
  
-#### Vista de capas
+### Vista de capas
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/capas.jpg)
  
-#### Vista de componentes y conectores
+### Vista de componentes y conectores
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/componentes.jpg)
  
-#### Vista de despliegue
+### Vista de despliegue
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/despliegue.jpg)
  
-#### Vista de modelos de datos (un diagrama E-R por cada base de datos).
+### Vista de modelos de datos (un diagrama E-R por cada base de datos).
  
 Para cada una de estas vistas se proporciona un diagrama teniendo en cuenta que cada microservicio tiene su base de datos independientemente si es sql o nosql, para esto se usarán herramientas como mongodb y MySQL dependiendo el nivel de complejidad de cada microservicio.
 
 Las vistas son las siguientes: 
  
-#### Users
+### Users
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/user.jpeg)
 
-#### post
+### post
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/post.jpeg)
 
-#### Reservation
+### Reservation
 
 ![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/reservation.jpeg)
