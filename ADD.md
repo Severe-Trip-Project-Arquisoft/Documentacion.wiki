@@ -1,6 +1,6 @@
 
 
-Trip advisor ADD
+<div class=pull-right> # Trip advisor ADD </div>
 
 Estudiantes:
 Daniel Alfonso Pinzon Chavarria
