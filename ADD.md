@@ -1,4 +1,4 @@
-# Trip advisor ADD logo!!!!!
+![SevereTrip](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/LogoSevereTrip.png)
 ## Estudiantes:
 - Daniel Alfonso Pinzon Chavarria 
 - Alex Jose Alberto Barreto Cajicá 
@@ -65,7 +65,7 @@ Luego vamos a evaluar la importancia y la dificultad de cada una de las tareas c
  
 De este modo tenemos cada una de las historias de usuario evaluadas y así podemos atender a cual va a ser el odren a desarrollar. También cabe mencionar que la participación de cada uno de los estudiantes fue dispuesta de la siguiente manera:
 
-# imagen de microservicios!!!!!!!!!
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/img4.JPG)
 
 Una salvedad de este recuadro es que las tareas en cuyo código aparece un asterisco, significa que esta tarea ha sido heredada de varias historias de usuario pero se le asignó el código de la historia más prioritario.
  
@@ -165,12 +165,20 @@ Como se mencionó anteriormente se trabaja con Docker y Rancher, no se tienen ca
 ## Diseño Arquitectónico con descripción por vista
  
 #### Vista de descomposición
+
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/descomposicion.jpg)
  
 #### Vista de capas
+
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/capas.jpg)
  
 #### Vista de componentes y conectores
+
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/componentes.jpg)
  
 #### Vista de despliegue
+
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/despliegue.jpg)
  
 #### Vista de modelos de datos (un diagrama E-R por cada base de datos).
  
@@ -178,13 +186,14 @@ Para cada una de estas vistas se proporciona un diagrama teniendo en cuenta que 
 
 Las vistas son las siguientes: 
  
-#### Client
+#### Users
 
-#### Provider
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/user.jpeg)
 
-#### postProvider
+#### post
 
-#### Favorites
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/post.jpeg)
 
-#### Reservoir
+#### Reservation
 
+![](https://github.com/Severe-Trip-Project-Arquisoft/Documentacion/blob/master/figs/reservation.jpeg)
