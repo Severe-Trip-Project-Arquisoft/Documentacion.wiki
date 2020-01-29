@@ -1,11 +1,11 @@
 # Trip advisor ADD
 ## Estudiantes:
-**Daniel Alfonso Pinzon Chavarria, 
-Alex Jose Alberto Barreto Cajicá, 
-Katherine Viviana Sierra Briñez, .
-Alberto Nicolai Romero Martinez, 
-Julian David Rodriguez Ruiz, 
-Verbo Sebastian Camacho Silva**
+- Daniel Alfonso Pinzon Chavarria 
+- Alex Jose Alberto Barreto Cajicá 
+- Katherine Viviana Sierra Briñez
+- Alberto Nicolai Romero Martinez 
+- Julian David Rodriguez Ruiz 
+- Verbo Sebastian Camacho Silva
  
 ## Introducción 
 
