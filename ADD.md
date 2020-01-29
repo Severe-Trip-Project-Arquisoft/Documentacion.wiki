@@ -64,53 +64,16 @@ Luego vamos a evaluar la importancia y la dificultad de cada una de las tareas c
 | a1 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 
  
 De este modo tenemos cada una de las historias de usuario evaluadas y así podemos atender a cual va a ser el odren a desarrollar. También cabe mencionar que la participación de cada uno de los estudiantes fue dispuesta de la siguiente manera:
- 
- 
- 
-usuario
 
+# imagen de microservicios!!!!!!!!!
 
-
-
-reservación
-cliente + ´proveedor + favorites
-post + comentarios
-mensajes
-reservación + pagos
-c1* - auth cliente
-cp1 - Petición a publicaciones
-c4 - Formulario de mensaje 1 a 1
-cp3- Guardar reserva. (id de cliente, y de publicación)
-c1- petición del perfil a cliente
-cp2* - Petición a publicaciones (con filtros)
-
-
-cp5 Obtener reservas (De proveedor)
-c2- actualización de perfil cliente
-p1- Formulario anuncio - (evaluar, retornar)
-
-
-cp5- Contestar reservas. (proveedor)
-cp2 - acceder a perfil de proveedor
-c3- Formulario de comentario y calificación.
-
-
-cp5- Guardar reservas.
-p1* - Autenticación de proveedor
-cp3- Petición a publicación a reservar.
-
-
-cp4 Obtener reservas (De cliente)
- 
 Una salvedad de este recuadro es que las tareas en cuyo código aparece un asterisco, significa que esta tarea ha sido heredada de varias historias de usuario pero se le asignó el código de la historia más prioritario.
  
-
+## Requisitos No Funcionales (RNF) 
  
-Requisitos No Funcionales (RNF) 
+### Sprint N-1
  
-Sprint #1
- 
-Lenguajes y frameworks
+#### Lenguajes y frameworks
  
 Para este primer Sprint vamos a plantear la información de los lenguajes y frameworks a utilizar dentro del desarrollo del Backend.
  
@@ -122,7 +85,7 @@ Para las bases de datos implementadas en los distintos microservicios, se pensó
  
 Para la parte de probar peticiones tendremos en cuenta la herramienta conocida como postman, esta tiene un gran despliegue a nivel local y es muy intuitiva al momento de solicitar una consulta a los microservicios, entonces nos ayudara bastante en la revisión de las distintas consultas.
  
-Estilo y/o patrones de arquitectura 
+#### Estilo y/o patrones de arquitectura 
  
 Existen varios patrones de arquitectura identificables dentro del proyecto, pero ante la limitante de no tener un gateway o un front que haga las peticiones directamente, hay pocos estilos de diseño a implementar.
  
@@ -130,108 +93,98 @@ Nosotros vamos a implementar varios patrones de diseño orientados a los microse
  
 Además de esto, para observar la funcionalidad entre microservicios, se podría implementar un MVC en donde el postman funcionaria como la vista y los microservicios serían el controlador, pero como tal no existiría una vista aparte, por ello hemos decidido incluir un patrón de peer to peer relacionado con la comunicación entre microservicios ya que ambos actúan tanto como cliente y servidor.
  
-Plataforma (contenedores) 
+#### Plataforma (contenedores) 
  
 Para el despliegue desde el principio está estipulado la utilización de docker como un creador de imágenes en donde se pueda ejecutar tanto Spring boot como los distintos lenguajes orientados a bases de datos (mysql y mongodb). También esto irá ligado a la conexión con docker para tener un despliegue en cloud.
  
 Hay una salvedad al usar AWS y es que al momento de utilizar las herramientas de cloud en el proyecto, Spring boot tiene un repositorio considerable de varios servicios de Amazon para usarlos, estos incluyen cosas como bases de datos y eureka para control del balanceo de cargas de cada microservicio. 
  
-Sprint #2
+### Sprint N-2
  
-Lenguajes y frameworks
+#### Lenguajes y frameworks
  
 Adicionalmente ahora hacemos la inclusión de de un lenguaje para Front-End, este es 
 React, este framework desarrollado desde facobook está enfocado para hacer más fácil el diseño y la conexión a los diferentes servicios, este tiene extensiones con conectores como fetch, axios (que fue el que usamos), apollo, etc.
  
 También hicimos un API Gateway enfocado a microservicios desarrollados en spring boot usando Spring Cloud, este podría decirse que es un complemento o dependencia de este framework y tiene su propio despliegue.
  
-Estilos de arquitectura
+#### Estilos de arquitectura
  
 Para este sprint se insertó un modelo MVC ya que está claro que desde las vistas se va a acceder a los distintos servicios de los nodos desplegados, esta información será vista, modificada y hasta eliminada por el usuario (teniendo en cuenta que aún no hemos implementado seguridad).
  
 También es claro que hacia el Back-End se está implementando un estilo de peticiones tipo REST para solicitar o enviar información a los controladores. 
  
-Plataforma (contenedores)
+#### Plataforma (contenedores)
  
 El despliegue del Front-End y el API Gateway, al igual que los demás nodos, se realizó en AWS, se puede visualizar su despliegue en la plataforma rancher, además como se mencionó anteriormente, se redujo la cantidad de microservicios desplegados.
  
-Sprint #3
+### Sprint N-3
  
-Lenguajes y frameworks
+#### Lenguajes y frameworks
  
 Nuevamente, se realizaron los servicios de seguridad y manejo de sesión desde el framework Spring Boot para tener coherencia y fácil acoplamiento al microservicio que se está puntualizando (User), ya que este es el que tiene estas opciones de seguridad.
  
 Además de esto, desde ReactJS se realizaron las vistas del login desde el sprint pasado y por ende solo se modificaron los formularios para que se admitieran almacenamiento de información de usuario y credenciales incrustadas.
  
-Estilos de arquitectura
+#### Estilos de arquitectura
  
 Prevalecen los estilos mencionados anteriormente y no hay adiciones a esto ya que la parte visual se está trabajando exactamente igual que en el sprint pasado, MVC. 
  
-Plataforma (contenedores)
+#### Plataforma (contenedores)
  
 Aunque hubo una reducción importante de contenedores, el despliegue se sigue haciendo de la misma manera que en sprints pasados (AWS, Docker, Rancher).
  
-Sprint #4
+### Sprint N-4
  
-Lenguajes y frameworks
+#### Lenguajes y frameworks
  
 Para el escalamiento horizontal se requiere trabajar con Docker y Rancher.
  
-Estilos de arquitectura
+#### Estilos de arquitectura
  
 Prevalecen los estilos mencionados anteriormente y no hay adiciones a esto ya que la parte visual se está trabajando exactamente igual que en el sprint pasado, MVC. 
  
-Plataforma (contenedores)
+#### Plataforma (contenedores)
  
 Como se mencionó anteriormente se trabaja con Docker y Rancher, no se tienen cambios sustanciales para esta entrega y se plantea no hacer más cambios en la arquitectura (al menos en el número de nodos) 
  
-Sprint #5
+### Sprint N-5
  
-Lenguajes y frameworks
+#### Lenguajes y frameworks
  
 Para el escalamiento horizontal se requiere trabajar con Docker y Rancher.
  
-Estilos de arquitectura
+#### Estilos de arquitectura
  
 Prevalecen los estilos mencionados anteriormente y no hay adiciones a esto ya que la parte visual se está trabajando exactamente igual que en el sprint pasado, MVC. 
  
-Plataforma (contenedores)
+#### Plataforma (contenedores)
  
 Como se mencionó anteriormente se trabaja con Docker y Rancher, no se tienen cambios sustanciales para esta entrega y se plantea no hacer más cambios en la arquitectura (al menos en el número de nodos por el escalamiento).
  
-Diseño Arquitectónico con descripción por vista
+## Diseño Arquitectónico con descripción por vista
  
-Vista de descomposición
+#### Vista de descomposición
  
-
+#### Vista de capas
  
-Vista de capas
+#### Vista de componentes y conectores
  
-
+#### Vista de despliegue
  
-Vista de componentes y conectores
- 
-
- 
-Vista de despliegue
- 
-
- 
-Vista de modelos de datos (un diagrama E-R por cada base de datos).
+#### Vista de modelos de datos (un diagrama E-R por cada base de datos).
  
 Para cada una de estas vistas se proporciona un diagrama teniendo en cuenta que cada microservicio tiene su base de datos independientemente si es sql o nosql, para esto se usarán herramientas como mongodb y MySQL dependiendo el nivel de complejidad de cada microservicio.
- 
+
 Las vistas son las siguientes: 
  
-Client
+#### Client
 
-Provider
+#### Provider
 
-postProvider
+#### postProvider
 
-Favorites
+#### Favorites
 
-Message
-PENDIENTE
-Reservoir
+#### Reservoir
 
